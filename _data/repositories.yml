@@ -1,13 +1,78 @@
 github_users:
   - gmazzuca
 
-repo_description_lines_max: 2
+# Static fallback metadata for the GitHub profile card (also refreshed live via GitHub API)
+github_profile:
+  login: gmazzuca
+  name: Guido Mazzuca
+  avatar_url: https://avatars.githubusercontent.com/u/71595211?v=4
+  html_url: https://github.com/gmazzuca
+  bio: "Mathematician (PhD) & Tulane Postdoc | Integrable Systems, Random Matrix Theory, Data Science, AI Engineering & Security | Creator @MathyOwl"
+  company: Tulane University
+  location: New Orleans
+  public_repos: 12
+  followers: 4
+  following: 1
 
-github_repos:
-  - alshedivat/al-folio
-  - jekyll/jekyll
-  - twbs/bootstrap
-  - jquery/jquery
-  - FortAwesome/Font-Awesome
-  - mathjax/MathJax
-  - jpswalsh/academicons
+repo_description_lines_max: 3
+
+# Grouped repositories rendered on /repositories/
+# Items can be either an object (with fallback metadata) or a simple "owner/repo" string.
+repo_groups:
+  - title: Tools, Templates & Teaching
+    description: LaTeX templates, calculus cheat sheets, and symbolic utilities.
+    repos:
+      - repo: gmazzuca/beamertheme-chalky
+        description: "A chalkboard Beamer theme for memorable scientific talks. Be memorable, use Chalky!"
+        language: TeX
+        stars: 1
+        forks: 0
+      - repo: gmazzuca/Mathy-Owl-Sheets
+        description: "Series of PDF and LaTeX files containing cheat sheets for calculus students."
+        language: TeX
+        stars: 0
+        forks: 0
+      - repo: gmazzuca/MaxMin1D
+        description: "Mathematica file that automatically does the first and second derivative test for a given function in 1D."
+        language: Mathematica
+        stars: 0
+        forks: 0
+
+  - title: Research Code
+    description: Numerical simulations and symbolic computations for integrable systems and random matrix theory.
+    repos:
+      - repo: gmazzuca/Correlation_Volterra
+        description: "Mathematica and Python code used to compute the correlation function of the Volterra lattice."
+        language: Mathematica
+        stars: 1
+        forks: 0
+      - repo: gmazzuca/LDP4LPP
+        description: 'Python & Mathematica code for "Discrete and Continuous Muttalib–Borodin process: Large deviations and Riemann–Hilbert analysis" (Husson, Mazzuca, Occelli, arXiv:2505.23164).'
+        language: Wolfram Language
+        stars: 0
+        forks: 0
+      - repo: gmazzuca/TodaCorrelation
+        description: 'Python code to compute equilibrium spacetime correlations of the Toda lattice, accompanying "Equilibrium Spacetime Correlations of the Toda Lattice on the Hydrodynamic Scale" (J. Stat. Phys. 2023, arXiv:2301.02431).'
+        language: Python
+        stars: 0
+        forks: 1
+      - repo: gmazzuca/RaMaIns
+        description: "Density of states for the AL, Schur, and IND lattices."
+        language: Python
+        stars: 0
+        forks: 0
+      - repo: gmazzuca/Random_Matrix_Alpha
+        description: "Simulation of the mean density of states for the Gaussian, Laguerre, and Jacobi alpha ensemble."
+        language: Python
+        stars: 0
+        forks: 1
+      - repo: gmazzuca/CorrelationFunctionShortRangeFPUT
+        description: "Python script to numerically compute and plot the correlation functions for the periodic FPUT chain."
+        language: Python
+        stars: 0
+        forks: 0
+      - repo: gmazzuca/FPUT_short_range
+        description: "Evolution of the classical Fermi-Pasta-Ulam-Tsingou chain with short-range interaction."
+        language: Python
+        stars: 0
+        forks: 0

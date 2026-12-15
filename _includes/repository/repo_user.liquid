@@ -1,34 +1,68 @@
-{% assign lang = site.lang | split: '-' | first %}
+{% assign profile = site.data.repositories.github_profile %}
+{% assign username = include.username | default: profile.login | default: 'gmazzuca' %}
+{% assign display_name = profile.name | default: username %}
+{% if profile.avatar_url %}
+  {% assign avatar_url = profile.avatar_url %}
+{% else %}
+  {% assign avatar_url = 'https://github.com/' | append: username | append: '.png?size=160' %}
+{% endif %}
+{% if profile.html_url %}
+  {% assign profile_url = profile.html_url %}
+{% else %}
+  {% assign profile_url = 'https://github.com/' | append: username %}
+{% endif %}
 
-{% case lang %}
-  {% when 'pt' %}
-    {% assign lang = site.lang %}
-
-  {% when 'zh' %}
-    {% assign lang_last = site.lang | split: '-' | last %}
-    {% case lang_last %}
-      {% when 'cn', 'sg', 'my', 'hans' %}
-        {% assign lang = 'cn' %}
-      {% when 'tw', 'hk', 'mo', 'hant' %}
-        {% assign lang = 'zh-tw' %}
-    {% endcase %}
-
-    {% comment %} Add a new language using when... if needed {% endcomment %}
-    {% comment %} If you still encounter language-display issues, check the available locale codes in github-readme-stats (different from ISO-639 standard used in your website) {% endcomment %}
-    {% comment %} https://github.com/anuraghazra/github-readme-stats?tab=readme-ov-file#available-locales {% endcomment %}
-{% endcase %}
-
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.username }}">
+<div class="gh-profile-card" data-gh-user="{{ username }}">
+  <div class="gh-profile-identity">
     <img
-      class="only-light w-100"
-      alt="{{ include.username }}"
-      src="{{ site.external_services.github_readme_stats_url }}/api/?username={{ include.username }}&theme={{ site.repo_theme_light }}&locale={{ lang }}&show_icons=true"
+      class="gh-profile-avatar"
+      src="{{ avatar_url }}"
+      alt="{{ display_name }} GitHub avatar"
+      width="84"
+      height="84"
+      loading="eager"
+      decoding="async"
     >
-    <img
-      class="only-dark w-100"
-      alt="{{ include.username }}"
-      src="{{ site.external_services.github_readme_stats_url }}/api/?username={{ include.username }}&theme={{ site.repo_theme_dark }}&locale={{ lang }}&show_icons=true"
-    >
-  </a>
+    <div class="gh-profile-meta">
+      <div class="gh-profile-heading">
+        <span class="gh-profile-name" data-gh-field="name">{{ display_name }}</span>
+        <span class="gh-profile-handle">@{{ username }}</span>
+      </div>
+      {% if profile.bio %}
+        <p class="gh-profile-bio" data-gh-field="bio">{{ profile.bio }}</p>
+      {% endif %}
+      {% if profile.company or profile.location %}
+        <p class="gh-profile-details">
+          {% if profile.company %}
+            <span><i class="fa-solid fa-building-columns" aria-hidden="true"></i> <span data-gh-field="company">{{ profile.company }}</span></span>
+          {% endif %}
+          {% if profile.location %}
+            <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> <span data-gh-field="location">{{ profile.location }}</span></span>
+          {% endif %}
+        </p>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="gh-profile-actions">
+    <ul class="gh-profile-stats" aria-label="GitHub profile statistics">
+      <li>
+        <span class="gh-stat-value" data-gh-field="public_repos">{{ profile.public_repos | default: 0 }}</span>
+        <span class="gh-stat-label">Repositories</span>
+      </li>
+      <li>
+        <span class="gh-stat-value" data-gh-field="followers">{{ profile.followers | default: 0 }}</span>
+        <span class="gh-stat-label">Followers</span>
+      </li>
+      <li>
+        <span class="gh-stat-value" data-gh-field="following">{{ profile.following | default: 0 }}</span>
+        <span class="gh-stat-label">Following</span>
+      </li>
+    </ul>
+
+    <a class="gh-profile-link" href="{{ profile_url }}" target="_blank" rel="noopener noreferrer">
+      <i class="fa-brands fa-github" aria-hidden="true"></i>
+      <span>View on GitHub</span>
+    </a>
+  </div>
 </div>

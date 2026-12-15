@@ -1,47 +1,60 @@
-{% assign repo_url = include.repository | split: '/' %}
-{% if site.data.repositories.github_users contains repo_url.first %}
-  {% assign show_owner = false %}
+{% if include.repository.repo %}
+  {% assign repo_full = include.repository.repo %}
+  {% assign repo_desc = include.repository.description | default: '' %}
+  {% assign repo_lang = include.repository.language | default: '' %}
+  {% assign repo_stars = include.repository.stars | default: 0 %}
+  {% assign repo_forks = include.repository.forks | default: 0 %}
 {% else %}
-  {% assign show_owner = true %}
+  {% assign repo_full = include.repository %}
+  {% assign repo_desc = '' %}
+  {% assign repo_lang = '' %}
+  {% assign repo_stars = 0 %}
+  {% assign repo_forks = 0 %}
 {% endif %}
 
-{% assign lang = site.lang | split: '-' | first %}
-
-{% case lang %}
-  {% when 'pt' %}
-    {% assign lang = site.lang %}
-
-  {% when 'zh' %}
-    {% assign lang_last = site.lang | split: '-' | last %}
-    {% case lang_last %}
-      {% when 'cn', 'sg', 'my', 'hans' %}
-        {% assign lang = 'cn' %}
-      {% when 'tw', 'hk', 'mo', 'hant' %}
-        {% assign lang = 'zh-tw' %}
-    {% endcase %}
-
-    {% comment %} Add a new language using when... if needed {% endcomment %}
-    {% comment %} If you still encounter language-display issues, check the available locale codes in github-readme-stats (different from ISO-639 standard used in your website) {% endcomment %}
-    {% comment %} https://github.com/anuraghazra/github-readme-stats?tab=readme-ov-file#available-locales {% endcomment %}
-{% endcase %}
-
-{% if site.data.repositories.repo_description_lines_max %}
-  {% assign max_lines = site.data.repositories.repo_description_lines_max %}
+{% assign repo_parts = repo_full | split: '/' %}
+{% if site.data.repositories.github_users contains repo_parts.first %}
+  {% assign repo_label = repo_parts[1] %}
 {% else %}
-  {% assign max_lines = 2 %}
+  {% assign repo_label = repo_full %}
 {% endif %}
 
-<div class="repo p-2 text-center">
-  <a href="https://github.com/{{ include.repository }}">
-    <img
-      class="only-light w-100"
-      alt="{{ include.repository }}"
-      src="{{ site.external_services.github_readme_stats_url }}/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_light }}&locale={{ lang }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}"
-    >
-    <img
-      class="only-dark w-100"
-      alt="{{ include.repository }}"
-      src="{{ site.external_services.github_readme_stats_url }}/api/pin/?username={{ repo_url[0] }}&repo={{ repo_url[1] }}&theme={{ site.repo_theme_dark }}&locale={{ lang }}&show_owner={{ show_owner }}&description_lines_count={{ max_lines }}"
-    >
-  </a>
-</div>
+{% assign lang_slug = repo_lang | downcase | replace: ' ', '-' %}
+
+<a
+  class="gh-repo-card"
+  href="https://github.com/{{ repo_full }}"
+  target="_blank"
+  rel="noopener noreferrer"
+  data-gh-repo="{{ repo_full }}"
+>
+  <div class="gh-repo-header">
+    <span class="gh-repo-title-wrap">
+      <i class="fa-solid fa-book-bookmark gh-repo-icon" aria-hidden="true"></i>
+      <span class="gh-repo-name">{{ repo_label }}</span>
+    </span>
+    <i class="fa-solid fa-arrow-up-right-from-square gh-repo-ext" aria-hidden="true"></i>
+  </div>
+
+  <p class="gh-repo-desc" data-gh-repo-field="description">{{ repo_desc }}</p>
+
+  <div class="gh-repo-footer">
+    <span class="gh-repo-lang{% if repo_lang == '' %} d-none{% endif %}" data-gh-repo-field="language-wrap">
+      <span class="gh-lang-dot gh-lang-{{ lang_slug }}" aria-hidden="true" data-gh-repo-field="language-dot"></span>
+      <span data-gh-repo-field="language">{{ repo_lang }}</span>
+    </span>
+
+    <span class="gh-repo-metrics">
+      <span class="gh-repo-metric" title="Stars">
+        <i class="fa-regular fa-star" aria-hidden="true"></i>
+        <span data-gh-repo-field="stars">{{ repo_stars }}</span>
+        <span class="sr-only">stars</span>
+      </span>
+      <span class="gh-repo-metric{% if repo_forks == 0 %} d-none{% endif %}" title="Forks" data-gh-repo-field="forks-wrap">
+        <i class="fa-solid fa-code-fork" aria-hidden="true"></i>
+        <span data-gh-repo-field="forks">{{ repo_forks }}</span>
+        <span class="sr-only">forks</span>
+      </span>
+    </span>
+  </div>
+</a>
