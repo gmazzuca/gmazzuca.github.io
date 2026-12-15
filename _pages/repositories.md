@@ -307,8 +307,9 @@ _styles: >
   {% endfor %}
   {% endif %}
 
-  {% if site.data.repositories.repo_groups %}
-  {% for group in site.data.repositories.repo_groups %}
+{% if site.data.repositories.repo_groups %}
+{% for group in site.data.repositories.repo_groups %}
+
   <section class="gh-repo-section">
     <h2>{{ group.title }}</h2>
     {% if group.description %}
@@ -323,7 +324,8 @@ _styles: >
   {% endfor %}
   {% endif %}
 
-  {% if site.data.repositories.github_repos %}
+{% if site.data.repositories.github_repos %}
+
   <section class="gh-repo-section">
     <h2>GitHub Repositories</h2>
     <div class="gh-repo-grid">
