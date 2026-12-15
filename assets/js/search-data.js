@@ -51,6 +51,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
+        },{id: "nav-repositories",
+          title: "repositories",
+          description: "Open-source tools, LaTeX templates, teaching resources, and research code.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/repositories/";
+          },
         },{id: "post-simulating-decision-making-with-the-linear-ballistic-accumulator",
         
           title: "Simulating Decision-Making with the Linear Ballistic Accumulator",
