@@ -53,7 +53,7 @@ ninja.data = [{
           },
         },{id: "nav-repositories",
           title: "repositories",
-          description: "Open-source tools, LaTeX templates, teaching resources, and research code.",
+          description: "Data science projects, open-source tools, LaTeX templates, teaching resources, and research code.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
@@ -116,7 +116,7 @@ ninja.data = [{
           section: "News",},{id: "news-new-preprint-out-painlevé-universality-classes-for-the-maximal-amplitude-solution-of-the-focusing-nonlinear-schrödinger-equation-with-randomness-with-a-gkogkou-and-k-mclaughlin-is-now-on-the-arxiv-we-investigate-the-universality-classes-of-extremal-solution-of-the-focusing-nls-equation-read-the-preprint-here",
           title: 'New Preprint out: Painlevé Universality classes for the maximal amplitude solution of the...',
           description: "",
-          section: "News",},{id: "news-my-paper-q-deformation-of-the-marchenko-pastur-law-joint-with-sung-soo-byun-and-yeong-gwang-jung-was-publieshed-in-international-mathematics-research-notices-read-it-here",
+          section: "News",},{id: "news-my-paper-q-deformation-of-the-marchenko-pastur-law-joint-with-sung-soo-byun-and-yeong-gwang-jung-was-published-in-international-mathematics-research-notices-read-it-here",
           title: 'My paper q-deformation of the Marchenko-Pastur law (joint with Sung-Soo Byun and Yeong-Gwang...',
           description: "",
           section: "News",},{id: "news-i-have-added-an-undergraduate-research-page-featuring-a-completed-project-on-the-linear-ballistic-accumulator-model-and-three-proposed-projects-one-on-toda-invariants-in-the-fput-lattice-one-on-the-spread-of-covid-19-across-connected-populations-and-one-on-inverse-scattering-for-kdv-each-project-includes-suggested-reading-and-a-short-animation",
@@ -124,6 +124,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-new-preprint-out-global-asymptotics-of-a-toda-soliton-condensate-with-random-scattering-data-joint-with-mateusz-piorkowski-is-now-available-on-arxiv-we-study-a-dense-toda-soliton-condensate-with-random-eigenvalues-and-norming-constants-establish-self-averaging-and-describe-its-five-macroscopic-finite-gap-regimes-across-the-space-time-plane-we-also-deduce-the-nonlinear-dispersion-relation-for-the-soliton-condensate-read-the-preprint-on-arxiv",
           title: 'New preprint out! Global Asymptotics of a Toda Soliton Condensate with Random Scattering...',
+          description: "",
+          section: "News",},{id: "news-new-code-out-lba-decision-model-is-a-python-project-on-how-people-make-fast-decisions-and-how-well-a-simple-mathematical-model-can-predict-them-it-is-based-on-the-linear-ballistic-accumulator-of-brown-and-heathcote-2008-and-uses-data-from-ratcliff-and-rouder-1998-it-builds-on-an-undergraduate-research-project-by-haley-daniel",
+          title: 'New code out! lba-decision-model is a Python project on how people make fast...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
