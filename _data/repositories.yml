@@ -10,7 +10,7 @@ github_profile:
   bio: "Mathematician (PhD) & Tulane Postdoc | Integrable Systems, Random Matrix Theory, Data Science, AI Engineering & Security | Creator @MathyOwl"
   company: Tulane University
   location: New Orleans
-  public_repos: 12
+  public_repos: 13
   followers: 4
   following: 1
 
@@ -19,6 +19,15 @@ repo_description_lines_max: 3
 # Grouped repositories rendered on /repositories/
 # Items can be either an object (with fallback metadata) or a simple "owner/repo" string.
 repo_groups:
+  - title: Data Science & Modeling
+    description: Statistical models fitted to real data and tested on unseen data.
+    repos:
+      - repo: gmazzuca/lba-decision-model
+        description: "Predicting what people choose, and how fast, from 23,848 real decisions: a Linear Ballistic Accumulator model in Python, with maximum-likelihood fitting, cross-validation on unseen sessions, and a logistic-regression baseline."
+        language: Python
+        stars: 0
+        forks: 0
+
   - title: Tools, Templates & Teaching
     description: LaTeX templates, calculus cheat sheets, and symbolic utilities.
     repos:

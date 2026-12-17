@@ -6,6 +6,6 @@ inline: true
 related_posts: false
 ---
 
-My paper **q-deformation of the Marchenko-Pastur law** (joint with Sung-Soo Byun and Yeong-Gwang Jung) was publieshed in _International Mathematics Research Notices_
+My paper **q-deformation of the Marchenko-Pastur law** (joint with Sung-Soo Byun and Yeong-Gwang Jung) was published in _International Mathematics Research Notices_.
 
 [Read it here](https://doi.org/10.1093/imrn/rnag134).

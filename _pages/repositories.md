@@ -2,7 +2,7 @@
 layout: page
 permalink: /repositories/
 title: repositories
-description: Open-source tools, LaTeX templates, teaching resources, and research code.
+description: Data science projects, open-source tools, LaTeX templates, teaching resources, and research code.
 nav: true
 nav_order: 7
 _styles: >
