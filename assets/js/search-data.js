@@ -58,6 +58,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/repositories/";
           },
+        },{id: "nav-wow-forever",
+          title: "WoW: Forever",
+          description: "A data-science side project on the economy of World of Warcraft: Forever.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/wow-forever/";
+          },
         },{id: "post-simulating-decision-making-with-the-linear-ballistic-accumulator",
         
           title: "Simulating Decision-Making with the Linear Ballistic Accumulator",
