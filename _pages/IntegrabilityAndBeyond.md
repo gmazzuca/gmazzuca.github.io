@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Integrability and Beyond
+nav_title: Integrability # short label for the menu
 permalink: /IntegrabilityandBeyond/
 description: This is the official webpage for the seminar Integrability and Beyond, organized by the research group of Kenneth D. T-R. McLaughlin from the mathematics department of Tulane University. The seminar is focused on the study of integrable systems, their applications, and related topics in mathematics and physics.
 nav: true

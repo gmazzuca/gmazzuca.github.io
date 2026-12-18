@@ -1,6 +1,7 @@
 ---
 layout: page
 title: undergraduate research
+nav_title: undergrad # short label for the menu
 permalink: /undergraduate-research/
 description: Completed work and possible projects in mathematical modeling and integrable systems.
 nav: true
@@ -16,7 +17,7 @@ _styles: >
 
 <div class="undergraduate-research">
   <p>
-    In this page you can find some of the old Undergraduate research project that I have supervised. Furthermore, there is a list of proposed projects with some suggested readings, please send me and email if you are interested in working on any of these and/or want some extra details.
+    On this page you can find some of the undergraduate research projects that I have supervised. There is also a list of proposed projects with suggested readings: please send me an email if you are interested in working on any of them or would like more details.
   </p>
 
   <section class="research-project" aria-labelledby="lba-heading">
