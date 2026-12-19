@@ -209,8 +209,8 @@ svg .fwd text.n { fill:#d8c39a; font-family:inherit; font-weight:400; font-size:
 <div class="pc-ev" id="pc-events"></div>
 <details style="margin-top:10px"><summary class="pc-sub" style="cursor:pointer">Table view</summary><div id="pc-table"></div></details>
 <p class="pc-note"><b>Market price</b>: average price of the cheapest 15% of units listed, so one cheap or silly listing does not move it.
-<b>Cheapest</b>: lowest unit price. Ranges up to a week show every hour; longer ones show one point per UTC day (the average of its hours),
-with 7- and 30-day moving averages. Drag the strip under the chart to move or resize the window. Event icons: <b>H</b> hotfix, <b>C</b> new content,
+<b>Cheapest</b>: lowest unit price. <span id="pc-resnote">Ranges up to a week show every hour; longer ones show one point per UTC day (the average of its hours),
+with 7- and 30-day moving averages.</span> Drag the strip under the chart to move or resize the window. Event icons: <b>H</b> hotfix, <b>C</b> new content,
 <b>L</b> launch, <b>D</b> our data.<span id="pc-tsmcredit"> Sales figures and TSM values: <a href="https://tradeskillmaster.com" rel="nofollow">Pricing data from TradeSkillMaster</a>
 (US region file, <span id="pc-tsmday"></span>).</span></p>
 </div>
@@ -550,7 +550,7 @@ const H = {110:{n:"Alliance", c:"var(--pc-s1)"}, 113:{n:"Horde", c:"var(--pc-s2)
 const HS = () => (it && it.hs) || [110,113];  // houses this item's data covers
 const HOUR=3600e3, DAY=864e5, GLYPH={hotfix:"H", content:"C", launch:"L", data:"D"}, NS="http://www.w3.org/2000/svg";
 const $ = id => document.getElementById(id);
-let DATA = {items:{}, events:[], last:null, tsm:null}, BASE=null, it=null, metric=1, rangeDays=0, view=null, navGeo=null, drag=null, token=0;
+let DATA = {items:{}, events:[], last:null, tsm:null}, BASE=null, COMMON=null, it=null, metric=1, rangeDays=0, view=null, navGeo=null, drag=null, token=0;
 let marker = (()=>{ try { return localStorage.getItem("wfMarker") || "dot"; } catch(e){ return "dot"; } })();
 const num = n => n==null ? "–" : Math.round(n).toLocaleString("en-US");
 const COIN = {g:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAaCAMAAACTisy7AAAAwFBMVEWslSUsIwJrVxExKQemjxdbVg2PdBjw7pvctRyIcRDw3mFkVhFFOwspIgmHdgXewSL//2ptXRGccgCqqlVVAADRv2D/AACZmQDUqlVVVVVIOA7///8AAADJqC6xiRHRuEjUtRLVtzS6lRfXxU7JqBUCAQCzlyr//wDYyWjlykhpVBGkjSzj2oXw1kPEqUTmxjeSdxzCnClXSw/ixQ7w1DpHOQ5QQhDCmRaReBgEAQAXEgNwXBDe0nN/fwAcEwWmfAtZCYIoAAAAQHRSTlPdHpVfrBTl//6r/lZghX38As8GAwP/AQUGA7EBA/78/f3+/v38KvsB/v618v///v74/27+/46w/tdLUmv/Ay/5uXBeJAAAAcdJREFUeNpVkomSoyAQhhuvmGuOvQ8OAUE0ajQxd2bn/d9qGrObyv5VUBQf3fw0DXTUm5/Oy+Vy92sXGlzHfgP89A2HiS9BhXqtgsv8FjHCLzjCXXXk/L1Luq5Lphtzh6jFNEk4Tw/My3bHKaHFX0jC6v3AMZCzNF3LFc/Bx8YICV1UHSLlORPywFWmgnlBPwFBGiRWeah8rOU8z3L+RGkBcUE3R5C5UshHKcuybRYZ+gIv9Dy1Uma5Z6r3GXqWb58j4g2ZHcj1CFWesR7dephFoYdhZdMRIsvYTT7t2cPNkUnJbixHIISQCKcnhGaDWdlqfEWv8CUSIZ77B9eNtLa3rWiZ0FJqwfLUuy3AzEE2Q+lc2wp3dVqIR3gBJofZZOKEqydXrTUawCIEFCtE59HKSoT1ta5nzjnNEPI9miUQx1g8aF1dT2r3FdMypjUkIS3e/K+cAguWiWs9w/swKTo6BoSSmAJ+2wWy7TPua3SDvGwB2fjZ2D3xE2RDM6yHpinLUtjEs89jJxT0Jwlf5QxBU+qyXO1Dcu8hvJiaMAKwKxREwcnQhwbz7WLOi2C/3+/Ck2+bRzjK/EHdgor/4fff90M/yH35AQcGVgJcK6cyAAAAAElFTkSuQmCC", s:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAaCAMAAACTisy7AAAAwFBMVEU/QT82Nja/v79BP0FMTExZX1kAAAB0d3RnaWeGh4aWl5aoqKi1trUDBAPGx8ZYWlh6gHoWGBY2NzYEBATn5+dERUReYl4pKyk5OjmdoJ1lZmX///9TVlMVFhVRVFEWGBa9w71HSUdKTEo4ODgVFRUcHBxHSUd/f387Ozt2dnba29o8QDyEhYRVVVUrLStdYl2qqqqZmZlmZmaSlJKCgoIvMy9ka2RdXV0fIR9haWEjHyNocGiAfoAgICBAREAmJCZrsORVAAAAQHRSTlPfRgTaClMD/P39/v7+LP70/lBuTv+1+42s/dEBtzHYdv+S0o2ICW4CBc//s6wDt7cEBQXL2zadiHO8OX/9J0txCSF4XwAAAY5JREFUeNplkodywjAMht0leSZkkQGEDS2ze4/3f6tKBgK96hKf4i+/JFsS4O2al2gyyfNNHjny17whYG/uaTZcFlkmsuHse7+3h9MoX9Zt2ZbetrE7hVFWh0RQaY2Isho66BxgVISsCKUypZIhYhX3vHI+h8QzUrBUYZvctyuAezEF6OVSMSAa+pWXD4BzcQkwq/h/5MBtXxJiC58pq7ilYqQ+QMIsI7jtcc6v8cjDnQRRqRbDbsTwrCvVHrJEk99imDCMK2W0UixCrtbQ1wG6uNJmhzxjiEd4Y6ymTIpeJiUrEbtcrYfGWEvJbBBYozmrDOkC7zgsahOkC2tssAgGlgtQUuTUR8H3ijpI08CbNSXBz3BDJ5mKOzcJKRlFJE7RObWSoz505tyVJOOja5umVrOMWD2moGsQ1LbXEVJ9pKJDtEpr8SJ/b5rt+rU/PFWtymCg64k7GRPXH2nSMR4MVNZ3f2bIxauHR3/rD6uX5MCa6XNJPC6KYvyTwNGa0QTXc/QA/If3nWbndtq4v87HJlfZMYrZAAAAAElFTkSuQmCC", c:"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAaCAMAAACTisy7AAAAwFBMVEUtFgbUsZVfJhGSVjFRJBNoMx8sEAk0Fw1ubgxVKhuVYkaGSiblcjmqalX//////3//AACFPBqZMzP//wCORhwAVQB9QiSXYknij1pqQTAAAACQSiaUVjKxeFKEORcIAQGma0eNRBulVyqtZDoMAwF6NRXLpIfFlnVOJRZuNRe4h2XKjGfIg1RNJRWaZEg3FApPJBLjxKhZKRdIGg5qOSRnLBkvFgxUKhlpMhW6gVanUBzBeky+knIlCwUSBAJ6RCdltr3gAAAAQHRSTlMb/wXkWNShYAOf4qgEBAECAdMFAX8D+bj+iAP9/f79Lf79/f1P/f/+rbX//v5t9o+T//e38PZz1dL+/v7/dIXTvsPrJQAAAbFJREFUeNplkud22zAMhSnv0aRNuklwaMuStSJ5x/b7v1Uu5VpJT+4PHQofLwCSYLwTs5/gcrmUqyrQWA/6qJVmeZU0k2bXlKMR/2CxrrIZKxVuXqBNstUf4TQZb0KllCDfF+1mP9f82x0GzQZEhUrIP2tqQ/GUwztgfDbgQdK5hBu6/skI7BFL1H1msLKyJXGDobAr1yXxg/MvDD3nV/I9IFfZBLaw8MRS86/sAUmFDwibNcPXwZW2DbH5Tng+soERkRBgFgYWjla/qHPCQYIMRD3Mrx6Yd3MIkqkEPHod1PnVSF/YOCAZmaaG3OPxHxzKtSEqbgg6AA7dle22g1LGr5KEjKLXFNh4blhpnFOPxmROce3ERsZOhE3G+J56KbvrmyYt+VldR04ExbYfOqqJLclmetKiYhxFde2kMboh8tz9mX+f2VcJ5vgvkNOx9YhwIfsKPsBHzre4Ihwwyw5msUB3tCtZ/9h6+0RDKU+IFybLivEE9/rzPgn6vDdrnOdwgL2Yn/V/M6Sny8WQbOnF77/Bnd0gxkUH0ypJkmob8Hf1o8l1J84/w8FjH3l43/8GXmZV7qKOs7UAAAAASUVORK5CYII="};
@@ -575,6 +575,7 @@ function series(){
     const dy=(it.d[h]||[]).map(r=>({t:Math.min(+new Date(r[0]+"T12:00:00Z"), lastH), v:r[metric], q:r[3]}));
     const ma=k=>dy.map((p,i)=> i+1<k ? null : {t:p.t, v:dy.slice(i+1-k,i+1).reduce((s,x)=>s+x.v,0)/k}).filter(Boolean);
     out[h]={hr, dy, ma7:ma(7), ma30:ma(30)};
+    if(it.ht && hr.length) out[h]={hr:[], dy:dy.filter(p=>p.t<hr[0].t).concat(hr), ma7:out[h].ma7, ma30:out[h].ma30};  // website: one line, daily then hourly tail
   }
   const ts=HS().flatMap(h=>[...out[h].hr,...out[h].dy].map(p=>p.t));
   out.start=Math.min(...ts); out.end=Math.max(...ts);
@@ -594,9 +595,11 @@ function tiles(){
   for(const h of HS()){ const r=(it.h[h]||[]).at(-1); tile(H[h].n+" market", coins(r?.[1]), r ? [num(r[3])+" listed · cheapest ", coins(r[2])] : "no listings now"); }
   if(HS().includes(116)){  // local page: Alliance vs Horde, against Blackwater's 15% cut
     const a=(it.h[110]||[]).at(-1)?.[1], h=(it.h[113]||[]).at(-1)?.[1];
-    if(a && h){ const lo=Math.min(a,h), gap=(Math.max(a,h)-lo)/lo, cheap=a<h?"Alliance":"Horde", dear=a<h?"Horde":"Alliance";
-      tile("Faction gap", Math.round(gap*100)+"%", gap>0.15/0.85 ? cheap+" cheaper by more than the 15% Blackwater cut: moving it to "+dear+" via Blackwater pays"
-                                                       : "inside the 15% Blackwater cut: "+cheap+" cheaper, but not worth moving"); } }
+    if(a && h){  // gap as a share of the dearer price, the price Blackwater's 15% cut is taken from
+      const lo=Math.min(a,h), hi=Math.max(a,h), gap=(hi-lo)/hi, net=0.85*hi-lo, cheap=a<h?"Alliance":"Horde", dear=a<h?"Horde":"Alliance";
+      const sub=[cheap+" is "+(gap*100).toFixed(1)+"% cheaper. Buy there, sell to "+dear+" via Blackwater: ", net>=0?"+":"−", coins(Math.abs(net)),
+                 " per unit after the 15% cut ("+(net>0?"pays":"does not pay")+")."];
+      tile("Faction gap", (gap*100).toFixed(1)+"%", sub); } }
   if(it.tr){ tile("Sold per day (US)", num(it.tr.spd), Math.round(it.tr.rate*100)+"% of listings sell · TSM");
     tile("Average sale (US)", it.tr.sale ? coins(it.tr.sale) : "–", ["TSM historical ", coins(it.tr.hist||null)]); }
   $("pc-asof").textContent = "Prices from our latest hourly snapshot: "+asOf(DATA.last)+". Updated every hour.";
@@ -645,7 +648,7 @@ function draw(){
     const lg=el("span"), k=el("span","pc-key"); k.style.borderTopColor=H[h].c; lg.append(k, document.createTextNode(H[h].n)); legend.append(lg); }
   if(showAvg && HS().some(h=>L[h].ma7.length)) for(const [lab,st] of [["7-day average","dashed"],["30-day average","dotted"]]){
     const lg=el("span"), k=el("span","pc-key"); k.style.borderTopStyle=st; k.style.borderTopColor="var(--pc-ink2)"; lg.append(k,document.createTextNode(lab)); legend.append(lg); }
-  $("pc-res").textContent = (hourly ? "· hourly points" : "· daily points") + (dense ? " (too many to mark: zoom in)" : "");
+  $("pc-res").textContent = (hourly ? "· hourly points" : it.ht ? "· daily points, then the last "+it.ht+" hourly snapshots" : "· daily points") + (dense ? " (too many to mark: zoom in)" : "");
   ends.sort((a,b)=>a.y-b.y); if(ends.length===2 && ends[1].y-ends[0].y<14){ ends[0].y-=7; ends[1].y+=7; }
   for(const e of ends) mk("text",{x:W-m.r+8,y:e.y+4,style:"fill:var(--pc-ink)"}).textContent=H[e.h].n;
   // events: small lettered icons under the plot; neighbours closer than 18px merge into a count
@@ -668,7 +671,7 @@ function draw(){
     const r=svg.getBoundingClientRect(), tx=t0+(ev.clientX-r.left-m.l)/(W-m.l-m.r)*span;
     const tt=times.reduce((b,x)=>Math.abs(x-tx)<Math.abs(b-tx)?x:b, times[0]);
     hair.setAttribute("x1",X(tt)); hair.setAttribute("x2",X(tt)); hair.setAttribute("opacity",.6);
-    const rows=[el("div","t", new Date(tt).toLocaleString("en-US", hourly?{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"UTC"}:{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"})+" UTC")];
+    const rows=[el("div","t", new Date(tt).toLocaleString("en-US", hourly||tt%DAY!==12*HOUR?{month:"short",day:"numeric",hour:"numeric",minute:"2-digit",timeZone:"UTC"}:{month:"short",day:"numeric",year:"numeric",timeZone:"UTC"})+" UTC")];
     for(const h of HS()){ const p=L[h].pts.find(p=>p.t===tt); if(!p) continue;
       const row=el("div"), k=el("span","pc-key"); k.style.borderTopColor=H[h].c; const cb=coins(p.v); cb.style.fontWeight=600; row.append(k, cb, document.createTextNode("  "+H[h].n+" · "+num(p.q)+" listed")); rows.push(row); }
     const day=new Date(tt).toISOString().slice(0,10); evs.filter(e=>e.day===day).forEach(e=>rows.push(evRow(e)));
@@ -680,7 +683,7 @@ function draw(){
   evd.append(el("span",null, evs.length ? "Events in this window: " : "Recent game changes: "));
   listed.forEach((e,i)=>{ const s=el("span"); s.append(el("b",null,e.day.slice(5)+" "), document.createTextNode(e.title+(i<listed.length-1?" · ":""))); evd.append(s); });
   const tb=el("table"), hd=el("tr"); ["Time","Alliance","Horde"].forEach(x=>hd.append(el("th",null,x))); tb.append(hd);
-  for(const tt of times.slice().reverse()){ const tr=el("tr"); tr.append(el("td",null,new Date(tt).toISOString().slice(0, hourly?13:10).replace("T"," ")+(hourly?":00":"")));
+  for(const tt of times.slice().reverse()){ const tr=el("tr"); tr.append(el("td",null,new Date(tt).toISOString().slice(0, hourly||tt%DAY!==12*HOUR?13:10).replace("T"," ")+(hourly||tt%DAY!==12*HOUR?":00":"")));
     for(const h of HS()){ const p=L[h].pts.find(p=>p.t===tt); const td=el("td"); td.append(p?coins(p.v):"–"); tr.append(td); } tb.append(tr); }
   $("pc-table").replaceChildren(tb);
 }
@@ -733,11 +736,18 @@ async function show(id, opts={}){
   const my=++token;
   if(opts.message){ none(opts.message); return; }
   let rec=DATA.items[id];
-  if(!rec && BASE){ try { const r=await fetch(BASE+id+".json"); if(r.ok){ const j=await r.json(); rec=j.item; DATA.events=j.events; DATA.last=j.last; DATA.tsm=j.tsm; } } catch(e){} }
+  if(!rec && BASE){ try {
+    // events, snapshot time and TSM date: one shared file, loaded once
+    COMMON = COMMON || fetch(BASE+"common.json").then(r=>r.ok?r.json():{}).catch(()=>({}));
+    const [r, c] = await Promise.all([fetch(BASE+id+".json"), COMMON]);
+    Object.assign(DATA, {events:c.events||[], last:c.last||null, tsm:c.tsm||null});
+    if(r.ok) rec=(await r.json()).item; } catch(e){} }
   if(my!==token) return;  // a newer item was asked for while this one loaded
   if(!rec){ none(opts.missing || "No auction-house listings for this item since our collection started."); return; }
   it=rec; $("pc-none").hidden=true; $("pc-info").hidden=!!opts.noInfo; $("pc-body").hidden=false;
   if(opts.title) rec.n=opts.title;
+  $("pc-resnote").textContent = rec.ht ? "Each point is the average of a UTC day, except the last "+rec.ht+" hourly snapshots, shown one by one; the dashed and dotted lines are the 7- and 30-day moving averages."
+    : "Ranges up to a week show every hour; longer ones show one point per UTC day (the average of its hours), with 7- and 30-day moving averages.";
   $("pc-tsmday").textContent=(DATA.tsm||"").slice(0,10); $("pc-tsmcredit").hidden=!DATA.tsm;  // credit only where TSM data is shown
   tiles(); setRange(Math.max(0,rangeDays)); draw();
 }
