@@ -211,8 +211,8 @@ svg .fwd text.n { fill:#d8c39a; font-family:inherit; font-weight:400; font-size:
 <p class="pc-note"><b>Market price</b>: average price of the cheapest 15% of units listed, so one cheap or silly listing does not move it.
 <b>Cheapest</b>: lowest unit price. Ranges up to a week show every hour; longer ones show one point per UTC day (the average of its hours),
 with 7- and 30-day moving averages. Drag the strip under the chart to move or resize the window. Event icons: <b>H</b> hotfix, <b>C</b> new content,
-<b>L</b> launch, <b>D</b> our data. Sales figures and TSM values: <a href="https://tradeskillmaster.com" rel="nofollow">Pricing data from TradeSkillMaster</a>
-(US region file, <span id="pc-tsmday"></span>).</p>
+<b>L</b> launch, <b>D</b> our data.<span id="pc-tsmcredit"> Sales figures and TSM values: <a href="https://tradeskillmaster.com" rel="nofollow">Pricing data from TradeSkillMaster</a>
+(US region file, <span id="pc-tsmday"></span>).</span></p>
 </div>
 <div class="pc-panel pc-empty" id="pc-none" hidden></div>
 </section>
@@ -738,7 +738,7 @@ async function show(id, opts={}){
   if(!rec){ none(opts.missing || "No auction-house listings for this item since our collection started."); return; }
   it=rec; $("pc-none").hidden=true; $("pc-info").hidden=!!opts.noInfo; $("pc-body").hidden=false;
   if(opts.title) rec.n=opts.title;
-  $("pc-tsmday").textContent=(DATA.tsm||"").slice(0,10);
+  $("pc-tsmday").textContent=(DATA.tsm||"").slice(0,10); $("pc-tsmcredit").hidden=!DATA.tsm;  // credit only where TSM data is shown
   tiles(); setRange(Math.max(0,rangeDays)); draw();
 }
 wire();
