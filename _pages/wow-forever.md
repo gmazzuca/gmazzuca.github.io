@@ -53,6 +53,7 @@ _styles: >
 <h2>Profession profits</h2>
 
 <a class="tool-card" href="{{ '/assets/wow-forever/professions.html' | relative_url }}">
+  <img src="{{ '/assets/img/wow-forever/professions.jpg' | relative_url }}" alt="The profession profits page for Alchemy on the Horde auction house: summary tiles and the top sellers with skill level, material cost, sale price, profit and daily sales" loading="lazy" width="1600" height="912">
   <div class="bar"><strong>Which profession, and which pair, earns the most</strong><span class="go">Open the rankings →</span></div>
 </a>
 
