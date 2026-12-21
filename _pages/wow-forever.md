@@ -24,10 +24,15 @@ _styles: >
 <div class="wow-forever">
 
 <p>
-  <em>World of Warcraft: Forever</em> launched on November 4, 2026, with a fresh economy that players are building from scratch. That makes it a rare chance to watch a whole market grow, so I am treating it as a data-science side project. The question I started from: <strong>if you invest your time in a profession, which one actually adds the most value?</strong>
+  <em>World of Warcraft: Forever</em> launched on November 4, 2026, with a fresh economy that players are building from scratch. That makes it a rare chance to watch a whole market grow, so I am treating it as a data-science side project. It tries to answer three questions:
 </p>
+<ul>
+  <li><strong>Is the economy healthy?</strong> Are prices rising, how much gold changes hands, and how far apart are the Alliance and Horde markets?</li>
+  <li><strong>Which profession earns the most?</strong> If you invest your time in a profession, which one adds the most value at the auction house, and which pair of professions works best together?</li>
+  <li><strong>When are the farming areas busiest?</strong> A longer-term idea: guessing it from when herbs, ore and leather reach the auction house.</li>
+</ul>
 <p>
-  Answering it will take time and effort. I started by collecting every recipe in the game, together with the materials each one needs, and turned that into my first tool: the Recipe Explorer.
+  Answering them will take time and effort. I started by collecting every recipe in the game, together with the materials each one needs, and turned that into my first tool: the Recipe Explorer.
 </p>
 
 <h2>Recipe explorer</h2>
@@ -48,11 +53,12 @@ _styles: >
 <h2>Coming next</h2>
 <ul>
   <li><strong>Profession value</strong>: putting auction prices on every step of the chain, to see which profession adds the most gold.</li>
+  <li><strong>Price indices</strong>: an inflation measure for the whole market and for raw materials, raid consumables and each profession's products. They already run every hour; they will appear here once a few weeks of data have built up.</li>
   <li><strong>Alliance vs Horde</strong>: the two factions trade on separate markets, and prices already differ. On December 18, Azerothian Diamonds were listed at about 3.1 gold on the Alliance side and 1.1 gold on the Horde side.</li>
 </ul>
 
 <h2>For CS and math nerds</h2>
-<p>All the data come from Blizzard's official API. For every recipe, I work backwards through the chain: which materials a craft needs, and where each one comes from (gathered, crafted, dropped or bought from a vendor). Every hour, I also save the listings of the Alliance and Horde auction houses. I have used Claude Code a lot for the coding.</p>
+<p>All the data come from Blizzard's official API. For every recipe, I work backwards through the chain: which materials a craft needs, and where each one comes from (gathered, crafted, dropped or bought from a vendor). Every hour, I also save the listings of the Alliance, Horde and Blackwater auction houses, and follow each listing from one hour to the next to tell sales from cancellations and expiries. I have used Claude Code a lot for the coding.</p>
 
 <p class="small-print">
   Data: recipes, item tooltips and auction listings from the Blizzard Battle.net API; cooldowns from the game client tables (via wago.tools); item sources from QuestieDB. World of Warcraft and Blizzard Entertainment are trademarks of Blizzard Entertainment, Inc. This is a personal fan project, not affiliated with or endorsed by Blizzard.
