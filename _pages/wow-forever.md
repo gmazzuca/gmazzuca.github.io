@@ -50,9 +50,22 @@ _styles: >
 </ul>
 <p>It works best on a computer screen; on a phone the chart scrolls sideways.</p>
 
+<h2>Profession profits</h2>
+
+<a class="tool-card" href="{{ '/assets/wow-forever/professions.html' | relative_url }}">
+  <div class="bar"><strong>Which profession, and which pair, earns the most</strong><span class="go">Open the rankings →</span></div>
+</a>
+
+<p>The second tool puts auction prices on every recipe, updated daily:</p>
+<ul>
+  <li>Pick a profession, or <strong>two of them</strong> for a pair, and see its <strong>best sellers</strong>: what the materials cost, what the product sells for, the profit, and how many sell each day.</li>
+  <li><strong>Add your bags</strong>: enter the materials you already have, and every cost and profit is recomputed for you (count them as free, or at what you could sell them for).</li>
+  <li>Compare professions and pairs on <strong>profit per craft</strong>, and follow it day by day.</li>
+  <li>Click any item to open its recipe in the Recipe Explorer and see what you need to make it.</li>
+</ul>
+
 <h2>Coming next</h2>
 <ul>
-  <li><strong>Profession value</strong>: putting auction prices on every step of the chain, to see which profession adds the most gold.</li>
   <li><strong>Price indices</strong>: an inflation measure for the whole market and for raw materials, raid consumables and each profession's products. They already run every hour; they will appear here once a few weeks of data have built up.</li>
   <li><strong>Alliance vs Horde</strong>: the two factions trade on separate markets, and prices already differ. On December 18, Azerothian Diamonds were listed at about 3.1 gold on the Alliance side and 1.1 gold on the Horde side.</li>
 </ul>
