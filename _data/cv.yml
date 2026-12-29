@@ -1,10 +1,12 @@
 cv:
   name: Guido Mazzuca
-  label: Mathematics Professor
+  label: Postdoctoral Researcher
   email: gmazzuca@tulane.edu
+  phone: "+1 (504) 527-3938"
   location: New Orleans, LA
+  website: https://gmazzuca.github.io
   image: ""
-  summary: I am a mathematician driven by the philosophy that mathematics should be seen, not just written. While my research tackles the rigorous intersection of Integrable Systems and Random Matrix Theory, my passion extends equally to education and community outreach. From visualizing complex concepts on my YouTube channel MathyOwl to organizing student programs like BATS and GIST, I am dedicated to bridging the gap between advanced research and accessible education.
+  summary: I am a mathematician driven by the philosophy that mathematics should be seen, not just written. My research focuses on the rigorous intersection of Integrable Systems (continuous PDEs such as NLS, KdV, and mKdV, and discrete lattices including Toda, Volterra, and Ablowitz-Ladik) and Random Matrix Theory, with a particular emphasis on soliton gases and Riemann-Hilbert problems. My passion extends equally to education and community outreach—from visualizing complex concepts on my YouTube channel MathyOwl to organizing student programs such as the Mini Math School and participating in GiST and BATS.
 
   social_networks:
     - network: GitHub
@@ -15,10 +17,10 @@ cv:
       username: 0000-0002-9795-6652
 
   address:
-    street: 6823 St Charles Ave
+    street: Department of Mathematics, Tulane University, 6823 St Charles Ave
     city: New Orleans
-    region: Louisiana
-    postalCode: LA 70118
+    region: LA
+    postalCode: "70118"
     countryCode: US
 
   sections:
@@ -26,83 +28,297 @@ cv:
       - institution: SISSA - Scuola Internazionale Superiore di Studi Avanzati
         location: Trieste, Italy
         url: https://www.sissa.it/
-        area: Mathematics
-        studyType: PhD
+        area: Integrable Systems
+        studyType: PhD in Mathematics (with honors)
         start_date: "2017"
         end_date: "2021"
-        score: ""
-        courses: "Integrable Systems"
-        mentor: Prof. Tamara Grava and Prof. Alberto Maspero
+        highlights:
+          - "Thesis: *Nonlinear Lattices and Random Matrices*"
+          - "Advisors: Prof. Tamara Grava and Prof. Alberto Maspero"
+          - "Lutman Prize (2022) — Best PhD thesis in Mathematics"
+          - "SISSA PhD Fellowship (2017–2021)"
 
       - institution: University of Milan
         location: Milan, Italy
         area: Mathematics
-        studyType: Bachelor and Master's Degree
+        studyType: MSc & BSc in Mathematics
         start_date: "2012"
         end_date: "2017"
-        score: 110/110 cum laude
+        highlights:
+          - "MSc in Mathematics with honors (110/110 cum laude)"
+          - "BSc in Mathematics"
 
     Experience:
       - company: Tulane University
         position: Postdoctoral Researcher
         location: New Orleans, LA
-        start_date: "2023"
-        end_date: present
+        start_date: "2023-08-11"
+        end_date: Present
+        summary: "Mentor: Professor Kenneth McLaughlin"
+        highlights:
+          - "Deduced the behavior of correlation functions for the Volterra lattice by applying the theory of Generalized Hydrodynamics."
+          - "Investigated the behavior of the NLS with random initial data, collaborating with Profs. M. Girotti, R. Jenkins, M. Yattselev, T. Grava, and K. McLaughlin."
+          - "Analyzed the behavior of the NLS equation in the *condensed soliton gas* regime in joint work with Prof. K. McLaughlin and Dr. A. Gkogkou."
+          - "Derived a Large Deviation principle for the Jacobi-Muttalib-Borodin ensemble and computed its density of states in collaboration with Prof. A. Occelli and Prof. J. Husson."
+          - "Characterized the combinatorial and analytical properties of the density of states of the *q*-Laguerre polynomials alongside Prof. Sung-Soo Byun and Yeong-Gwang Jung."
+          - "Discovered the universal behavior of the *N*-soliton solution with maximal modulus in joint work with Prof. K. McLaughlin and Dr. A. Gkogkou."
+          - "Spearheaded a collaboration with Dr. G. Orsatti and Dr. A. Gkogkou to study the long-time behavior of the NLS soliton gas."
+          - "Teaching & Mentoring: Instructor for Calculus I (Fall 2023), Calculus II & Coordinator (Spring 2024, Spring 2025), Calculus III (Fall 2025), Complex Analysis 400/600-level (Spring 2026), and Introduction to Applied Math (Fall 2026); Senior Seminar mentor (Spring 2026); graduate student co-advisor (Fall 2025 – Present)."
+          - "Service & Grants: Organizer of the Applied Math Seminar (2026–2027), AMS Sectional Meetings (*Integrability and Randomness*, Fall 2025; *Integrability and Beyond*, Fall 2026), and *Mini Math School* (2024–2025); recipient of MATRIX-Simon Travel Grant (2025) and Tulane Postdoc Travel Grants (2024–2025)."
 
-      - company: KTH Royal Institute of Technology , Stockholm, Sweden
+      - company: Mittag-Leffler Institute
+        position: Junior Fellow
+        location: Stockholm, Sweden
+        start_date: "2024-09-01"
+        end_date: "2024-12-13"
+        summary: "Fall 2024 (September – December 2024). Funded by the Mittag-Leffler Institute Junior Fellowship."
+        highlights:
+          - "Analyzed a dense Toda soliton condensate with random eigenvalues and random norming constants in joint work with Dr. M. Piorkowski (Durham University), deriving its leading-order asymptotics and nonlinear dispersive relation."
+          - "Established a joint project with Dr. D. Ofner at KTH to define a new exactly solvable random matrix ensemble related to the *Itoh–Narita–Bogoyavlenskii* lattice."
+
+      - company: KTH Royal Institute of Technology
         position: Postdoctoral Researcher
         location: Stockholm, Sweden
-        start_date: "2021"
-        end_date: "2023"
+        start_date: "2021-10-01"
+        end_date: "2023-08-10"
+        summary: "Mentor: Professor Håkan Hedenmalm. Funded by KAW grant 2018.0344."
+        highlights:
+          - "Executed a deep numerical investigation of the correlation functions of the Toda lattice, demonstrating agreement with Generalized Hydrodynamic predictions in collaboration with Profs. K. McLaughlin, T. Kriecherbauer, H. Spohn, T. Grava, and C. Mendl."
+          - "Uncovered a connection between the Circular β ensemble and the Ablowitz-Ladik lattice, enabling the computation of moments and the density of states for the lattice."
+          - "Formulated connections between several random matrix ensembles and integrable systems to compute the density of states for these models alongside Prof. T. Grava, Dr. M. Gisonni, and Prof. G. Gubbiotti."
+          - "Established a central limit theorem-type result for all classical β ensembles at high temperature and several integrable models in joint work with Dr. R. Mémin."
+          - "Tutor for the graduate course *Integrable systems with random initial data* at the LMS-CMI Research School in Reading, UK (May 2022); awarded European Commission Marie-Curie Fellowship as PI (2023, declined for personal reasons)."
+
+      - company: SLMath (ex MSRI)
+        position: Program Associate
+        location: Berkeley, CA
+        start_date: "2021-08-16"
+        end_date: "2021-09-15"
+        summary: "August – September 2021. Partially funded by the IPaDEGAN grant and the Simons Laufer Mathematical Sciences Institute."
+        highlights:
+          - "Contributed to the program *Universality and Integrability in Random Matrix Theory and Interacting Particle Systems*."
+          - "Derived a large deviation principle for the Ablowitz-Ladik lattice and for the Circular β ensemble at high temperature in collaboration with Dr. R. Mémin."
+
+      - company: SISSA - Scuola Internazionale Superiore di Studi Avanzati
+        position: Graduate Student
+        location: Trieste, Italy
+        start_date: "2017-10-01"
+        end_date: "2021-09-24"
+        summary: "Advisors: Professor Tamara Grava and Professor Alberto Maspero. Partially funded by the IPaDEGAN grant (MSCA RISE 778010)."
+        highlights:
+          - "Calculated the density of states and the moments of the classical β ensemble at high temperature using loop equations, and defined the anti-symmetric Gaussian α ensemble in joint work with Prof. P. J. Forrester."
+          - "Computed the correlation functions for the short-range harmonic chain, asymptotically describing the behavior of their peaks in terms of special functions with Profs. K. McLaughlin, T. Grava, and T. Kriecherbauer."
+          - "Identified a relationship between the classical β ensemble at high temperature and specific integrable models to compute their density of states in particular regimes."
+          - "Demonstrated that the conserved quantities of the Toda lattice serve as adiabatic invariants for the Fermi-Pasta-Ulam-Tsingou model, explaining its almost periodic behavior."
+          - "Service & Grants: Co-organizer of *Integrable Systems in Geometry and Mathematical Physics* (SISSA, 2021), *Integrable Systems Around the World* (2020), and CIRM conference/research school (Marseille, 2019); LYSM Research Grant (2019)."
 
     Volunteer:
-      - company: BATS and GIST
-        position: Organizer
+      - company: GiST (Girls in Stem at Tulane) and BATS
+        position: Volunteer
         location: New Orleans, LA
-        start_date: "2023"
-        end_date: present
-        summary: Organizer for BATS and GIST math outreach programs.
+        start_date: "2025"
+        end_date: "2026"
+        summary: "Participated in a series of STEM outreach events designed for high school students (Fall 2025 and Spring 2026)."
+
+      - company: SISSA 4 School
+        position: Volunteer
+        location: Trieste, Italy
+        start_date: "2017"
+        end_date: "2021"
+        summary: "Participated in a series of outreach events designed for high school students."
+
+      - company: Trieste NEXT
+        position: Volunteer
+        location: Trieste, Italy
+        start_date: "2017"
+        end_date: "2019"
+        summary: "Participated in this scientific fair, designing activities for high-school and middle school students."
 
     Publications:
-      - title: Adiabatic invariants for the FPUT and Toda chain in the thermodynamic limit.
+      - title: "q-deformation of the Marchenko–Pastur law"
+        authors:
+          - Sung-Soo Byun
+          - Yeong-Gwang Jung
+          - Guido Mazzuca
+        publisher: "International Mathematics Research Notices, Volume 2026, Issue 13, rnag134"
+        releaseDate: "2026"
+        url: https://doi.org/10.1093/imrn/rnag134
+        summary: "S. Byun, Y. Jung, G. Mazzuca."
+
+      - title: "Soliton Synchronization with Randomness: Rogue Waves and Universality"
+        authors:
+          - Manuela Girotti
+          - Tamara Grava
+          - Robert Jenkins
+          - Guido Mazzuca
+          - Kenneth McLaughlin
+          - Maxim Yattselev
+        publisher: "Nonlinearity, Volume 38, Issue 11, 115003"
+        releaseDate: "2025"
+        url: https://doi.org/10.1088/1361-6544/ae1435
+        summary: "M. Girotti, T. Grava, R. Jenkins, G. Mazzuca, K. McLaughlin, M. Yattselev."
+
+      - title: "The formation of a soliton gas condensate for the focusing nonlinear Schrödinger equation"
+        authors:
+          - Aikaterini Gkogkou
+          - Guido Mazzuca
+          - Kenneth McLaughlin
+        publisher: "Journal of Nonlinear Waves, 1:e14"
+        releaseDate: "2025"
+        url: https://doi.org/10.1017/jnw.2025.10016
+        summary: "A. Gkogkou, G. Mazzuca, K. McLaughlin."
+
+      - title: "Generalized Hydrodynamics for the Volterra lattice: ballistic and nonballistic behavior of correlation functions"
         authors:
           - Guido Mazzuca
-          - Tamara Grava
-          - Alberto Maspero
-          - Antonio Ponno
-        publisher: Communications in Mathematical Physics
-        releaseDate: "2023"
-        url: https://doi.org/10.1007/s00220-020-03866-2
-        summary: We study the periodic Fermi-Pasta-Ulam-Tsingou system as a perturbation of the periodic Toda lattice equations. Exploiting this idea, we show that the Toda integral of motions are adiabatic invariants for the Fermi-Pasta-Ulam-Tsingou system in the thermodynamic limit. This result holds in probability with respect to the Gibbs measure of the system.
+        publisher: "Journal of Physics A: Mathematical and Theoretical, 57, 395207"
+        releaseDate: "2024"
+        url: https://doi.org/10.1088/1751-8121/ad742b
+        summary: "G. Mazzuca."
 
-      - title: Generalized Gibbs ensemble of the Ablowitz-Ladik lattice, circular beta-ensemble and double confluent Heun equation
+      - title: "CLT for β ensembles at high-temperature, and for integrable systems: a transfer operator approach"
         authors:
           - Guido Mazzuca
           - Ronan Mémin
-        publisher: Annales Henri Poincaré
+        publisher: "Annales Henri Poincaré"
         releaseDate: "2024"
         url: https://doi.org/10.1007/s00023-024-01435-0
-        summary: In this paper, we prove a polynomial Central Limit Theorem for several integrable models, and for the β ensembles at high-temperature with polynomial potential. Furthermore, we are able to relate the mean values, the variances and the correlations of the moments of these integrable systems with one of the β ensembles. Moreover, we show that for several integrable models, the local functions' space-correlations decay exponentially fast.
+        summary: "G. Mazzuca, R. Mémin."
 
-      - title: Generalized Gibbs ensemble of the Ablowitz-Ladik lattice, circular beta-ensemble and double confluent Heun equation
+      - title: "Equilibrium Spacetime Correlations of the Toda Lattice on the Hydrodynamic Scale"
         authors:
           - Guido Mazzuca
           - Tamara Grava
-        publisher: Communications in Mathematical Physics
+          - Thomas Kriecherbauer
+          - Kenneth T.-R. McLaughlin
+          - Christian B. Mendl
+          - Herbert Spohn
+        publisher: "Journal of Statistical Physics, 190"
+        releaseDate: "2023"
+        url: https://doi.org/10.1007/s10955-023-03155-x
+        summary: "G. Mazzuca, T. Grava, T. Kriecherbauer, K. T.-R. McLaughlin, C. B. Mendl, H. Spohn."
+
+      - title: "Generalized Gibbs ensemble of the Ablowitz-Ladik lattice, circular β-ensemble and double confluent Heun equation"
+        authors:
+          - Guido Mazzuca
+          - Tamara Grava
+        publisher: "Communications in Mathematical Physics"
         releaseDate: "2023"
         url: https://doi.org/10.1007/s00220-023-04642-8
-        summary: We consider the discrete defocusing nonlinear Schrödinger equation in its integrable version, which is called defocusing Ablowitz-Ladik lattice. We consider initial data sample according to the Generalized Gibbs ensemble for this lattice with periodic boundary conditions with period N. In this setting, the Lax matrix of the Ablowitz-Ladik lattice is a random CMV-periodic matrix, and it is related to the Killip-Nenciu circular β-ensemble at high-temperature. Furthermore, we obtain the generalized free energy of the Ablowitz-Ladik lattice and the density of states of the random Lax matrix by establishing a mapping to the one-dimensional log-gas. For the Gibbs measure related to the Hamiltonian of the Ablowitz-Ladik flow, we obtain the density of states via a particular solution of the double-confluent Heun equation.
+        summary: "G. Mazzuca, T. Grava."
+
+      - title: "Discrete integrable systems and random Lax matrices"
+        authors:
+          - Massimo Gisonni
+          - Tamara Grava
+          - Giorgio Gubbiotti
+          - Guido Mazzuca
+        publisher: "Journal of Statistical Physics, 190, Article 10"
+        releaseDate: "2023"
+        url: https://doi.org/10.1007/s10955-022-03024-z
+        summary: "M. Gisonni, T. Grava, G. Gubbiotti, G. Mazzuca."
+
+      - title: "Large Deviations for Ablowitz-Ladik lattice, and the Schur flow"
+        authors:
+          - Guido Mazzuca
+          - Ronan Mémin
+        publisher: "Electronic Journal of Probability, 28"
+        releaseDate: "2023"
+        url: https://doi.org/10.1214/23-EJP941
+        summary: "G. Mazzuca, R. Mémin."
+
+      - title: "On the mean Density of States of some matrices related to the beta ensembles and an application to the Toda lattice"
+        authors:
+          - Guido Mazzuca
+        publisher: "Journal of Mathematical Physics, 63, 043501"
+        releaseDate: "2022"
+        url: https://doi.org/10.1063/5.0076539
+        summary: "G. Mazzuca."
+
+      - title: "The classical beta ensembles with beta proportional to 1/N: from loop equations to Dyson's disordered chain"
+        authors:
+          - Guido Mazzuca
+          - Peter J. Forrester
+        publisher: "Journal of Mathematical Physics, Special Issue in honour of F. Dyson"
+        releaseDate: "2021"
+        url: https://doi.org/10.1063/5.0048481
+        summary: "G. Mazzuca, P. J. Forrester."
+
+      - title: "Correlation functions for a chain of short range oscillators"
+        authors:
+          - Tamara Grava
+          - Thomas Kriecherbauer
+          - Guido Mazzuca
+          - Kenneth D. T.-R. McLaughlin
+        publisher: "Journal of Statistical Physics, 183"
+        releaseDate: "2021"
+        url: https://doi.org/10.1007/s10955-021-02735-z
+        summary: "T. Grava, T. Kriecherbauer, G. Mazzuca, K. D. T.-R. McLaughlin."
+
+      - title: "Adiabatic invariants for the FPUT and Toda chain in the thermodynamic limit"
+        authors:
+          - Tamara Grava
+          - Alberto Maspero
+          - Guido Mazzuca
+          - Antonio Ponno
+        publisher: "Communications in Mathematical Physics, 380, pp. 811–851"
+        releaseDate: "2020"
+        url: https://doi.org/10.1007/s00220-020-03866-2
+        summary: "T. Grava, A. Maspero, G. Mazzuca, A. Ponno."
+
+      - title: "Global Asymptotics of a Toda Soliton Condensate with Random Scattering Data"
+        authors:
+          - Guido Mazzuca
+          - Mateusz Piorkowski
+        publisher: "Preprint — arXiv:2611.12748 (2026)"
+        releaseDate: "Preprint"
+        url: https://arxiv.org/abs/2611.12748
+        summary: "G. Mazzuca, M. Piorkowski."
+
+      - title: "Painlevé Universality classes for the maximal amplitude solution of the Focusing Nonlinear Schrödinger Equation with randomness"
+        authors:
+          - Aikaterini Gkogkou
+          - Guido Mazzuca
+          - Kenneth D. T.-R. McLaughlin
+        publisher: "Preprint — arXiv:2602.05101 (2026)"
+        releaseDate: "Preprint"
+        url: https://arxiv.org/abs/2602.05101
+        summary: "A. Gkogkou, G. Mazzuca, K. D. T.-R. McLaughlin."
+
+      - title: "Discrete and Continuous Muttalib–Borodin process: Large deviations and Riemann–Hilbert analysis"
+        authors:
+          - Jonathan Husson
+          - Guido Mazzuca
+          - Alessandra Occelli
+        publisher: "Preprint — arXiv:2505.23164 (2025)"
+        releaseDate: "Preprint"
+        url: https://arxiv.org/abs/2505.23164
+        summary: "J. Husson, G. Mazzuca, A. Occelli."
 
     Skills:
       - name: Mathematics
         level: Master
         icon: fa-solid fa-hashtag
-        keywords: "Integrable Systems, PDE, Random Matrix Theory, Soliton Gas, GHD, Orthogonal Polynomials, Riemann-Hilbert Problems"
+        keywords:
+          - Integrable Systems
+          - Nonlinear Dispersive PDEs (NLS, KdV, mKdV)
+          - Discrete Lattices (Toda, Volterra, Ablowitz-Ladik)
+          - Random Matrix Theory
+          - Soliton Gases
+          - Generalized Hydrodynamics (GHD)
+          - Orthogonal & q-Orthogonal Polynomials
+          - Riemann-Hilbert Problems
+          - Large Deviation Theory
 
       - name: Programming
         level: Advanced
         icon: fa-solid fa-code
-        keywords: "Python, MATLAB, Mathematica, LaTeX, Markdown"
+        keywords:
+          - Python
+          - MATLAB
+          - Mathematica
+          - LaTeX
+          - Markdown
 
     Languages:
       - name: Italian
@@ -115,18 +331,52 @@ cv:
         summary: "Basic knowledge"
 
     Interests:
-      - name: Mathematics
+      - name: Integrable Systems & Soliton Gases
+        icon: fa-solid fa-wave-square
+        keywords:
+          - Continuous PDEs (NLS, KdV, mKdV)
+          - Discrete Lattice Models (Toda, Volterra, Ablowitz-Ladik)
+          - Long-Time Asymptotics & Dispersive Dynamics
+          - Soliton Gases & Generalized Hydrodynamics (GHD)
+
+      - name: Random Matrix Theory & Asymptotic Analysis
         icon: fa-solid fa-tag
-        keywords: "Integrable Systems, PDE, Random Matrix Theory, Soliton Gas, GHD, Orthogonal Polynomials, Riemann-Hilbert Problems, Neural Networks"
+        keywords:
+          - Standard & Random Riemann-Hilbert Problems
+          - Classical β-Ensembles at High Temperature
+          - Muttalib–Borodin Ensembles
+          - Orthogonal & q-Orthogonal Polynomials
+          - Large Deviations
+
+      - name: Additional Interests
+        icon: fa-solid fa-lightbulb
+        keywords:
+          - Neural Networks
+          - Mathematical Visualization & Outreach (MathyOwl)
 
     Projects:
-      - name: Mathematical Fundation of Soliton Gas theory and Generalized Hydrodynamics
-        summary: Study of the mathematical aspects of Soliton Gas theory and Generalized Hydrodynamics (GHD) for integrable PDEs.
+      - name: Mathematical Foundation of Soliton Gas Theory and Generalized Hydrodynamics
+        summary: Study of the long-time behavior, dispersive properties, and soliton gas dynamics of continuous integrable PDEs (NLS, KdV, mKdV) and discrete nonlinear lattices (Toda, Volterra, Ablowitz-Ladik) via Riemann-Hilbert problems and Generalized Hydrodynamics.
         highlights:
-          - Soliton Gas
-          - Generalized Hydrodynamics
-        start_date: 2017-01-01
+          - Condensed soliton gas regimes, rogue waves, and Painlevé universality classes for the focusing NLS equation with random initial data.
+          - Global asymptotics of dense Toda soliton condensates with random scattering data and hydrodynamic spacetime correlations for Toda and Volterra lattices.
+        start_date: "2017-01-01"
         end_date: present
+
+      - name: Random Matrix Ensembles, Large Deviations, and q-Orthogonal Polynomials
+        summary: Investigating deep connections between discrete integrable systems, random Lax matrices, high-temperature β-ensembles, Muttalib–Borodin processes, and q-deformations of classical random matrix laws.
+        highlights:
+          - q-deformation of the Marchenko–Pastur law and combinatorial/analytical properties of q-Laguerre polynomials.
+          - Large deviation principles and Riemann–Hilbert analysis for discrete and continuous Muttalib–Borodin ensembles, as well as Circular β-ensembles and Itoh–Narita–Bogoyavlenskii models.
+        start_date: "2020-01-01"
+        end_date: present
+
+      - name: IPaDEGAN (MSCA RISE 778010)
+        summary: Contributor during PhD to the Marie Skłodowska-Curie Actions funded project (PI Prof. Gregorio Falqui, 2018–2023), developing new approaches to study integrable dynamical systems with randomness.
+        highlights:
+          - Funded under Horizon 2020 Marie Skłodowska-Curie Actions (MSCA RISE 778010).
+        start_date: "2018-01-01"
+        end_date: "2023-12-31"
 
     References:
       - name: Professor Tamara Grava
