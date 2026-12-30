@@ -12,6 +12,27 @@ In this page you can access all the material for the courses that I taught in th
 
 {% include calendar.liquid calendar_id='30a3e3e7241d02c62e43f1081dc0c95fbadfa98ded349fed11ff08bf089b93b5@group.calendar.google.com' timezone='GMT-05:00 Central time - Chicago' %}
 
+### **Spring 2027: Complex Analysis**
+
+**Course Code:** MATH 4300 / 6300
+_Tulane University_
+
+This is an introductory course on complex analysis for undergraduate and graduate students. We begin with complex numbers and their algebraic and geometric properties before exploring analyticity, elementary functions, complex integration via the Cauchy integral formula, Taylor and Laurent series, residues, and conformal mappings.
+
+**Grading Scheme:**
+
+- **Midterm Exams:** 45%
+- **Final Exam:** 30%
+- **Homework:** 25%
+
+<details>
+  <summary><strong>Course Material (click to expand)</strong></summary>
+
+  <p>Lecture notes and assignments will be posted here by chapter throughout the semester.</p>
+</details>
+
+---
+
 ### **Fall 2026: Intro to Applied Math**
 
 **Course Code:** MATH 2240
