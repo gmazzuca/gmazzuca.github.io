@@ -65,7 +65,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/wow-forever/";
           },
-        },{id: "post-simulating-decision-making-with-the-linear-ballistic-accumulator",
+        },{id: "post-evaluating-linear-ballistic-accumulator-models-on-23-848-fast-decisions",
+        
+          title: "Evaluating Linear Ballistic Accumulator Models on 23,848 Fast Decisions",
+        
+        description: "Extending an undergraduate Linear Ballistic Accumulator project with stimulus-dependent drifts, session-grouped cross-validation, convention recovery notes, and parameter diagnostics.",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/lba-decision-model/";
+          
+        },
+      },{id: "post-simulating-decision-making-with-the-linear-ballistic-accumulator",
         
           title: "Simulating Decision-Making with the Linear Ballistic Accumulator",
         
