@@ -65,18 +65,7 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/wow-forever/";
           },
-        },{id: "post-library-of-local-parametrices",
-        
-          title: "Library of Local Parametrices",
-        
-        description: "An open online reference for 21 local model Riemann-Hilbert problems under one outward-ray convention.",
-        section: "Posts",
-        handler: () => {
-          
-            window.location.href = "/blog/2026/library-of-local-parametrices/";
-          
-        },
-      },{id: "post-simulating-decision-making-with-the-linear-ballistic-accumulator",
+        },{id: "post-simulating-decision-making-with-the-linear-ballistic-accumulator",
         
           title: "Simulating Decision-Making with the Linear Ballistic Accumulator",
         
@@ -145,9 +134,6 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-new-code-out-lba-decision-model-is-a-python-project-on-how-people-make-fast-decisions-and-how-well-a-simple-mathematical-model-can-predict-them-it-is-based-on-the-linear-ballistic-accumulator-of-brown-and-heathcote-2008-and-uses-data-from-ratcliff-and-rouder-1998-it-builds-on-an-undergraduate-research-project-by-haley-daniel",
           title: 'New code out! lba-decision-model is a Python project on how people make fast...',
-          description: "",
-          section: "News",},{id: "news-new-resource-online-the-library-of-local-parametrices-is-now-live-it-collects-21-local-model-riemann-hilbert-problems-fourteen-2-times-2-models-and-seven-higher-rank-models-under-a-single-outward-ray-orientation-convention-for-more-details-see-this-blog-post",
-          title: 'New resource online! The Library of Local Parametrices is now live. It collects...',
           description: "",
           section: "News",},{id: "projects-project-1",
           title: 'project 1',
